@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#390b16">
+  <meta name="build-version" content="2026-12-02.1">
+  <title>Golden Rose OS</title>
+  <link rel="stylesheet" href="style.css?v=2026-12-02.1">
+</head>
+<body>
+  <div id="startup" class="screen startup-screen">
+    <div class="startup-ornament">✦</div>
+    <div class="startup-rose" aria-hidden="true">🌹</div>
+    <div class="startup-title">GOLDEN ROSE <span>OS</span></div>
+    <p class="startup-tagline">Where Luxury Meets Technology</p>
+    <div class="loading-track"><span></span></div>
+    <small>Preparing your desktop…</small>
+  </div>
+
+  <section id="login" class="screen login-screen hidden">
+    <div class="login-card">
+      <div class="login-emblem">🌹</div>
+      <p class="eyebrow">WELCOME TO</p>
+      <h1>Golden Rose <span>OS</span></h1>
+      <p class="login-subtitle">A little luxury, every time you sign in.</p>
+      <label for="loginName">Your username</label>
+      <input id="loginName" maxlength="24" autocomplete="username" placeholder="Enter your name">
+      <div id="pinWrap" class="hidden">
+        <label for="loginPin">PIN</label>
+        <input id="loginPin" type="password" inputmode="numeric" maxlength="12" autocomplete="current-password" placeholder="Enter your PIN">
+      </div>
+      <p id="loginError" class="error-text" role="alert"></p>
+      <button id="enterDesktop" class="gold-button">Enter Desktop <span>✧</span></button>
+      <button id="loginSettings" class="text-button">Login settings</button>
+    </div>
+  </section>
+
+  <main id="desktop" class="desktop hidden">
+    <div class="desktop-shimmer" aria-hidden="true"></div>
+    <div id="desktopIcons" class="desktop-icons" aria-label="Desktop applications">
+      <button class="desktop-icon" data-app="explorer"><span>📁</span><b>File Explorer</b></button>
+      <button class="desktop-icon" data-app="text"><span>📝</span><b>Text Editor</b></button>
+      <button class="desktop-icon" data-app="calculator"><span>🧮</span><b>Calculator</b></button>
+      <button class="desktop-icon" data-app="photos"><span>🖼️</span><b>Photo Studio</b></button>
+      <button class="desktop-icon" data-app="media"><span>🎵</span><b>Media Player</b></button>
+      <button class="desktop-icon" data-app="pdf"><span>📕</span><b>PDF Reader</b></button>
+      <button class="desktop-icon" data-app="settings"><span>⚙️</span><b>Personalization</b></button>
+      <button class="desktop-icon" data-app="games"><span>🎮</span><b>Game Center</b></button>
+      <button class="desktop-icon" data-app="calendar"><span>📅</span><b>Calendar</b></button>
+      <button class="desktop-icon" data-app="notes"><span>🌹</span><b>Notes</b></button>
+      <button class="desktop-icon" data-app="home"><span>🌐</span><b>Homepage</b></button>
+      <button class="desktop-icon" data-app="recycle"><span>🗑️</span><b>Recycle Bin</b></button>
+    </div>
+
+    <div id="windowLayer" class="window-layer"></div>
+
+    <aside id="startMenu" class="start-menu hidden">
+      <div class="start-brand"><span>🌹</span><div><b>Golden Rose OS</b><small>Luxury desktop</small></div></div>
+      <div class="start-user"><span id="startAvatar">G</span><div><b id="startUserName">Guest</b><small>Welcome back</small></div></div>
+      <div class="start-apps" id="startApps"></div>
+      <div class="start-footer">
+        <button id="lockButton">♙ Lock</button>
+        <button id="restartButton">↻ Restart</button>
+      </div>
+    </aside>
+
+    <aside id="notificationCenter" class="notification-center hidden">
+      <div class="panel-heading"><div><small>GOLDEN ROSE OS</small><h2>Notifications</h2></div><button id="closeNotifications" aria-label="Close">×</button></div>
+      <div id="notificationList" class="notification-list"><p class="empty-state">You're all caught up. ✨</p></div>
+      <button id="clearNotifications" class="outline-button">Clear notifications</button>
+    </aside>
+
+    <div id="widgetClock" class="desktop-widget">
+      <small>THE TIME IS</small><strong id="widgetTime">12:00</strong><span id="widgetDate"></span>
+    </div>
+
+    <footer class="taskbar">
+      <button id="startButton" class="start-button" aria-label="Open Start menu"><span>🌹</span><b>Start</b></button>
+      <div id="taskbarApps" class="taskbar-apps"></div>
+      <div class="taskbar-tray">
+        <button id="notificationButton" class="tray-button" aria-label="Notifications">♢<i id="notificationDot"></i></button>
+        <button id="trayClock" class="tray-clock"><b id="taskbarTime">12:00</b><small id="taskbarDate"></small></button>
+      </div>
+    </footer>
+  </main>
+
+  <input id="filePicker" type="file" multiple hidden>
+  <input id="imagePicker" type="file" accept="image/*" hidden>
+  <input id="pdfPicker" type="file" accept="application/pdf,.pdf" hidden>
+  <input id="mediaPicker" type="file" accept="audio/*,video/*" multiple hidden>
+  <div id="toastRegion" class="toast-region" aria-live="polite"></div>
+  <script src="script.js?v=2026-12-02.1"></script>
+</body>
+</html>
